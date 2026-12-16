@@ -1,12 +1,5 @@
 # Council memo — Junction 2027 Problem 2: The Missing Spare Part (Nagpur)
 
-> **Post-council note (parent, user request).** The product decisions below stand unchanged. The
-> **architecture** was simplified after the council to fit a hackathon: one Flask app + SQLite, server-rendered
-> pages, polling, lazy wave evaluation, in-app supplier inbox; no Next.js/Supabase/worker/WhatsApp Cloud
-> API/LLM/VLM/maps/GPS/payment integration in the prototype. The council's five-component architecture and
-> the "PWA-first + WhatsApp notification adapter" decision are superseded by README §8; the channel
-> recommendation (in-app inbox first, WhatsApp as an optional later layer) still holds.
-
 **Question.** How should a small hackathon team approach a spare-parts discovery-and-delivery product for
 Nagpur's industrial belt so that it is demoable end-to-end in a prototype, usable with paper/spreadsheet
 inventory, fast from request to part-in-hand, and credible as a seed that starts with 5 factories in one MIDC
